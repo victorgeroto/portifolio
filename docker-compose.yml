@@ -1,0 +1,15 @@
+# Backend (FastAPI) em container: não precisa de Python nem venv na máquina.
+# Frontend: rode `npm run dev` dentro de /frontend (o Vite já aponta /api para a porta 8000).
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      GITHUB_USERNAME: ${GITHUB_USERNAME:-victorgeroto}
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+      WATCHFILES_FORCE_POLLING: "true" # recarrega ao salvar arquivos no Windows
+    volumes:
+      - ./backend/app:/app/app
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    restart: unless-stopped

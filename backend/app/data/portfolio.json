@@ -1,0 +1,672 @@
+{
+  "profile": {
+    "firstName": "Victor",
+    "lastName": "Toledo",
+    "fullName": "Victor Toledo",
+    "role": {
+      "pt": "Desenvolvedor Full Stack",
+      "en": "Full Stack Developer"
+    },
+    "avatar": "https://avatars.githubusercontent.com/u/132359789?v=4",
+    "location": "Sorocaba, SP, Brasil",
+    "locationUrl": "https://www.google.com/maps/place/Sorocaba",
+    "current": {
+      "title": {
+        "pt": "Desenvolvedor Full Stack",
+        "en": "Full Stack Developer"
+      },
+      "company": "T4E Group",
+      "url": "https://t4egroup.com.br"
+    },
+    "email": "victorgeroto28@gmail.com",
+    "github": "victorgeroto",
+    "links": {
+      "github": "https://github.com/victorgeroto",
+      "linkedin": "https://www.linkedin.com/in/victortoledo28/"
+    },
+    "resume": "/curriculo.pdf"
+  },
+  "metrics": [
+    {
+      "value": "Full Stack",
+      "label": {
+        "pt": "Aplicações de ponta a ponta com Next.js, Django e Spring Boot, da interface às regras de negócio.",
+        "en": "End-to-end applications with Next.js, Django and Spring Boot, from interfaces to business logic."
+      }
+    },
+    {
+      "value": "Multi-tenant",
+      "label": {
+        "pt": "Plataformas com isolamento por cliente em PostgreSQL, autenticação e evidências auditáveis.",
+        "en": "Platforms with per-tenant PostgreSQL isolation, authentication and auditable evidence."
+      }
+    },
+    {
+      "value": "APIs & IA",
+      "label": {
+        "pt": "APIs REST e integrações com inteligência artificial, pagamentos e serviços externos.",
+        "en": "REST APIs and integrations with artificial intelligence, payments and external services."
+      }
+    },
+    {
+      "value": "Cloud & CI/CD",
+      "label": {
+        "pt": "Entrega contínua no Google Cloud e pesquisa de arquiteturas de software com protótipos na AWS.",
+        "en": "Continuous delivery on Google Cloud and software architecture research with AWS prototypes."
+      }
+    }
+  ],
+  "about": {
+    "pt": [
+      "Sou desenvolvedor full stack, tenho 19 anos e formação técnica e tecnológica pelo SENAI. Gosto de atuar em todo o ciclo de desenvolvimento: do levantamento de requisitos à entrega de soluções escaláveis.",
+      "Na [T4E Group](https://t4egroup.com.br), desenvolvo plataformas web para recrutamento e conformidade. Uma delas organiza vagas e candidatos em um pipeline Kanban, usa correspondência algorítmica e integra IA, pagamentos e canais de divulgação. A outra centraliza treinamentos e evidências auditáveis, com isolamento por cliente, assinatura digital e entrega contínua em nuvem.",
+      "Em paralelo, sou bolsista de pesquisa no SESI/SENAI, aprofundando minha capacidade de avaliar linguagens, ecossistemas e decisões arquiteturais com método e evidências. Meu perfil combina interfaces em React e Next.js, APIs em Django, FastAPI e Spring Boot, bancos relacionais e NoSQL, arquitetura multi-tenant, integrações externas, segurança e entrega em nuvem. Consigo transformar requisitos de negócio em funcionalidades completas, colaborar com diferentes áreas e assumir uma solução do desenho técnico à evolução em produção."
+    ],
+    "en": [
+      "I'm a 19-year-old full stack developer with technical and technologist degrees from SENAI. I like owning the whole cycle: from gathering requirements to shipping solutions that scale.",
+      "At [T4E Group](https://t4egroup.com.br), I build web platforms for recruiting and compliance. One organizes jobs and candidates in a Kanban pipeline, uses algorithmic matching and integrates AI, payments and publishing channels. The other centralizes training and auditable evidence, with tenant isolation, digital signatures and continuous cloud delivery.",
+      "I'm also a research fellow at SESI/SENAI, strengthening my ability to evaluate languages, ecosystems and architectural decisions through method and evidence. My profile combines React and Next.js interfaces, APIs with Django, FastAPI and Spring Boot, relational and NoSQL databases, multi-tenant architecture, external integrations, security and cloud delivery. I can turn business requirements into complete features, collaborate across disciplines and own a solution from technical design through production evolution."
+    ]
+  },
+  "approach": [
+    {
+      "key": "e2e",
+      "icon": "branch",
+      "title": {
+        "pt": "Ponta a ponta",
+        "en": "End to end"
+      },
+      "text": {
+        "pt": "Participo de todo o ciclo: levantamento de requisitos, modelagem, implementação e entrega das sprints, com Scrum e GitFlow.",
+        "en": "I take part in the whole cycle: requirements, modeling, implementation and sprint delivery, using Scrum and GitFlow."
+      },
+      "proof": {
+        "pt": "Plataformas web · T4E Group",
+        "en": "Web platforms · T4E Group"
+      }
+    },
+    {
+      "key": "arch",
+      "icon": "layers",
+      "title": {
+        "pt": "Arquitetura que escala",
+        "en": "Architecture that scales"
+      },
+      "text": {
+        "pt": "Multi-tenancy com isolamento por cliente no PostgreSQL, APIs REST em camadas e separação clara entre domínio, serviço e persistência.",
+        "en": "Multi-tenancy with per-client isolation in PostgreSQL, layered REST APIs and a clear split between domain, service and persistence."
+      },
+      "proof": {
+        "pt": "T4E Group · GreenAgri",
+        "en": "T4E Group · GreenAgri"
+      }
+    },
+    {
+      "key": "sec",
+      "icon": "shield",
+      "title": {
+        "pt": "Segurança e auditoria",
+        "en": "Security and auditability"
+      },
+      "text": {
+        "pt": "Assinatura digital com HMAC SHA-256, autenticação JWT e trilhas de auditoria em MongoDB para processos de compliance.",
+        "en": "HMAC SHA-256 digital signatures, JWT authentication and MongoDB audit trails for compliance workflows."
+      },
+      "proof": {
+        "pt": "T4E Group · CreatorFlow",
+        "en": "T4E Group · CreatorFlow"
+      }
+    },
+    {
+      "key": "cloud",
+      "icon": "cloud",
+      "title": {
+        "pt": "Cloud e entrega contínua",
+        "en": "Cloud and continuous delivery"
+      },
+      "text": {
+        "pt": "Pipelines de CI/CD no Google Cloud, contêineres com Docker e certificações AWS Academy e Google Cloud Foundations.",
+        "en": "CI/CD pipelines on Google Cloud, Docker containers and AWS Academy and Google Cloud Foundations certifications."
+      },
+      "proof": {
+        "pt": "GCP · AWS · Docker",
+        "en": "GCP · AWS · Docker"
+      }
+    }
+  ],
+  "stack": [
+    {
+      "key": "languages",
+      "label": {
+        "pt": "Linguagens",
+        "en": "Languages"
+      },
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Java",
+        "C#"
+      ]
+    },
+    {
+      "key": "frontend",
+      "label": {
+        "pt": "Frontend",
+        "en": "Frontend"
+      },
+      "items": [
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "Bootstrap",
+        "React Native"
+      ]
+    },
+    {
+      "key": "backend",
+      "label": {
+        "pt": "Backend",
+        "en": "Backend"
+      },
+      "items": [
+        "Node.js",
+        "FastAPI",
+        "Django",
+        "Django REST Framework",
+        "Spring Boot",
+        "ASP.NET Core"
+      ]
+    },
+    {
+      "key": "data",
+      "label": {
+        "pt": "Banco de dados",
+        "en": "Databases"
+      },
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "SQLite"
+      ]
+    },
+    {
+      "key": "cloud",
+      "label": {
+        "pt": "Cloud & DevOps",
+        "en": "Cloud & DevOps"
+      },
+      "items": [
+        "AWS",
+        "Google Cloud",
+        "Docker",
+        "Docker Compose",
+        "CI/CD"
+      ]
+    },
+    {
+      "key": "tools",
+      "label": {
+        "pt": "Ferramentas",
+        "en": "Tools"
+      },
+      "items": [
+        "Git",
+        "GitHub",
+        "GitFlow",
+        "Scrum",
+        "Power BI",
+        "Power Apps"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "T4E Group",
+      "url": "https://t4egroup.com.br",
+      "location": "Votorantim, SP",
+      "mode": {
+        "pt": "Presencial",
+        "en": "On-site"
+      },
+      "positions": [
+        {
+          "title": {
+            "pt": "Desenvolvedor Web Full Stack",
+            "en": "Full Stack Web Developer"
+          },
+          "start": "2026-04",
+          "end": null,
+          "highlights": {
+            "pt": [
+              "Desenvolvo funcionalidades ponta a ponta para uma plataforma B2B/B2C de recrutamento: interfaces em Next.js, regras de negócio e APIs em Django, modelagem no PostgreSQL e fluxo Kanban para vagas e candidatos.",
+              "Implemento integrações que conectam o produto a IA, Asaas, Indeed e Google Jobs, cuidando do contrato entre serviços, tratamento de dados e experiência das jornadas de publicação e candidatura.",
+              "Na plataforma de treinamento e conformidade, atuo na construção de recursos multi-tenant, assinatura digital HMAC SHA-256, trilhas de auditoria em MongoDB e entregas via CI/CD no Google Cloud com Spring Boot, Next.js e TypeScript.",
+              "Transformo requisitos em entregas de sprint: participo da descoberta, detalho soluções técnicas, versiono com GitFlow, reviso mudanças e acompanho a entrega em ambiente de nuvem."
+            ],
+            "en": [
+              "I build end-to-end features for a B2B/B2C recruiting platform: Next.js interfaces, Django business rules and APIs, PostgreSQL modeling, and a Kanban flow for jobs and candidates.",
+              "I implement integrations with AI, Asaas, Indeed and Google Jobs, owning service contracts, data handling and the user journeys for publishing and applying.",
+              "On the training and compliance platform, I work on multi-tenant features, HMAC SHA-256 digital signatures, MongoDB audit trails and CI/CD delivery on Google Cloud with Spring Boot, Next.js and TypeScript.",
+              "I turn requirements into sprint deliveries: contributing to discovery, detailing technical solutions, versioning with GitFlow, reviewing changes and following delivery in cloud environments."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "company": "SESI/SENAI",
+      "url": "https://sorocaba.sp.senai.br",
+      "location": "Sorocaba, SP",
+      "mode": {
+        "pt": "Híbrido",
+        "en": "Hybrid"
+      },
+      "positions": [
+        {
+          "title": {
+            "pt": "Bolsista em Pesquisa e Tecnologia",
+            "en": "Research & Technology Fellow"
+          },
+          "type": {
+            "pt": "Bolsa",
+            "en": "Fellowship"
+          },
+          "start": "2025-02",
+          "end": null,
+          "highlights": {
+            "pt": [
+              "Pesquisa comparativa de linguagens, ecossistemas e arquiteturas de software.",
+              "Análise de dados e indicadores com Power BI.",
+              "Iniciação científica em engenharia de software: arquitetura, boas práticas e escalabilidade."
+            ],
+            "en": [
+              "Comparative research on programming languages, ecosystems and software architectures.",
+              "Data analysis and KPIs with Power BI.",
+              "Undergraduate research in software engineering: architecture, best practices and scalability."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "company": "Tech Week SENAI Sorocaba",
+      "url": "https://techweeksenai.com/",
+      "location": "Sorocaba, SP",
+      "mode": {
+        "pt": "Voluntário",
+        "en": "Volunteer"
+      },
+      "positions": [
+        {
+          "title": {
+            "pt": "Gestor de Projeto",
+            "en": "Gestor de Projeto"
+          },
+          "type": {
+            "pt": "Co-liderança técnica",
+            "en": "Technical co-lead"
+          },
+          "start": "2026-10",
+          "end": null,
+          "highlights": {
+            "pt": [
+              "Atuo como Gestor de Projeto ao lado de um parceiro na organização técnica da próxima edição da semana de tecnologia.",
+              "Apoio e oriento os novos desenvolvedores para que contribuam com segurança, entendam o fluxo do projeto e evoluam em conjunto."
+            ],
+            "en": [
+              "Serving as Gestor de Projeto alongside a partner, organizing the technical work for the next technology week edition.",
+              "Supporting and mentoring new developers so they can contribute confidently, understand the project workflow and grow together."
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt": "Desenvolvedor Full Stack",
+            "en": "Full Stack Developer"
+          },
+          "type": {
+            "pt": "Voluntário",
+            "en": "Volunteer"
+          },
+          "start": "2025-10",
+          "end": "2025-11",
+          "highlights": {
+            "pt": [
+              "Desenvolvi o front-end do hotsite do evento em React e participei da integração com a plataforma Even3 para inscrições.",
+              "Versionamento com Git/GitFlow e organização do trabalho com Scrum."
+            ],
+            "en": [
+              "Built the event hotsite front-end in React and contributed to its Even3 registration integration.",
+              "Version control with Git/GitFlow and work organized with Scrum."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "SENAI Sorocaba",
+      "url": "https://sorocaba.sp.senai.br",
+      "degree": {
+        "pt": "Graduação, Análise e Desenvolvimento de Sistemas",
+        "en": "Associate degree, Systems Analysis and Development"
+      },
+      "period": {
+        "pt": "Conclusão prevista em 2026",
+        "en": "Expected 2026"
+      },
+      "notes": {
+        "pt": "Engenharia de Software, Arquitetura, Banco de Dados, Cloud, Análise de Dados",
+        "en": "Software Engineering, Architecture, Databases, Cloud, Data Analysis"
+      }
+    },
+    {
+      "school": "SENAI Sorocaba",
+      "url": "https://sorocaba.sp.senai.br",
+      "degree": {
+        "pt": "Técnico em Desenvolvimento de Sistemas",
+        "en": "Technical degree, Systems Development"
+      },
+      "period": {
+        "pt": "Concluído em 2024",
+        "en": "Completed 2024"
+      },
+      "notes": {
+        "pt": "Concluído com desempenho máximo excedido",
+        "en": "Completed with top performance rating"
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "issuer": "AWS Academy",
+      "name": "AWS Academy Graduate — Cloud Developing",
+      "date": "2026-05",
+      "hours": 40,
+      "url": "https://www.credly.com/go/RLtnCs3j",
+      "topics": {
+        "pt": "Desenvolvimento de aplicações em nuvem na AWS",
+        "en": "Building cloud applications on AWS"
+      }
+    },
+    {
+      "issuer": "SENAI São Paulo",
+      "name": {
+        "pt": "Implantação de Serviços em Nuvem — Google Cloud Foundations",
+        "en": "Cloud Services Deployment — Google Cloud Foundations"
+      },
+      "date": "2025-05",
+      "hours": 40,
+      "url": null,
+      "topics": {
+        "pt": "IAM, Compute Engine, GCS, BigData, ML, App Engine",
+        "en": "IAM, Compute Engine, GCS, BigData, ML, App Engine"
+      }
+    },
+    {
+      "issuer": "SENAI São Paulo",
+      "name": "Microsoft Power BI",
+      "date": "2025-12",
+      "hours": 32,
+      "url": null,
+      "topics": {
+        "pt": "ETL, modelagem de dados, visualizações, indicadores e implantação de ativos",
+        "en": "ETL, data modeling, visualizations, KPIs and asset deployment"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "slug": "recruitment-platform",
+      "name": "Plataforma de Recrutamento",
+      "kind": {
+        "pt": "Profissional · T4E Group",
+        "en": "Professional · T4E Group"
+      },
+      "summary": {
+        "pt": "Plataforma B2B/B2C de recrutamento e seleção com pipeline Kanban de candidatos e matching algorítmico entre vagas e perfis.",
+        "en": "B2B/B2C recruiting platform with a Kanban candidate pipeline and algorithmic matching between jobs and profiles."
+      },
+      "details": {
+        "pt": "Integrações com IA, gateway de pagamentos Asaas e publicação de vagas no Indeed e Google Jobs.",
+        "en": "Integrations with AI, the Asaas payment gateway and job publishing to Indeed and Google Jobs."
+      },
+      "tags": [
+        "Django",
+        "DRF",
+        "PostgreSQL",
+        "Next.js",
+        "IA"
+      ],
+      "repo": null,
+      "url": null,
+      "architecture": {
+        "flow": [
+          "Next.js",
+          "Django REST",
+          "PostgreSQL"
+        ],
+        "integrations": [
+          "IA",
+          "Asaas",
+          "Indeed",
+          "Google Jobs"
+        ]
+      }
+    },
+    {
+      "slug": "compliance-platform",
+      "name": "Plataforma de Compliance",
+      "kind": {
+        "pt": "Profissional · T4E Group",
+        "en": "Professional · T4E Group"
+      },
+      "summary": {
+        "pt": "LMS de compliance multi-tenant: cada cliente isolado em PostgreSQL, com trilhas de treinamento e evidências auditáveis.",
+        "en": "Multi-tenant compliance LMS: each client isolated in PostgreSQL, with training tracks and auditable evidence."
+      },
+      "details": {
+        "pt": "Assinatura digital com HMAC SHA-256, logs de auditoria em MongoDB e pipeline de CI/CD no Google Cloud.",
+        "en": "HMAC SHA-256 digital signatures, MongoDB audit logs and a CI/CD pipeline on Google Cloud."
+      },
+      "tags": [
+        "Spring Boot",
+        "Java 17",
+        "Next.js",
+        "TypeScript",
+        "MongoDB",
+        "GCP"
+      ],
+      "repo": null,
+      "url": null,
+      "architecture": {
+        "flow": [
+          "Next.js",
+          "Spring Boot",
+          "PostgreSQL multi-tenant"
+        ],
+        "integrations": [
+          {
+            "pt": "MongoDB (logs)",
+            "en": "MongoDB (logs)"
+          },
+          "HMAC SHA-256",
+          "CI/CD GCP"
+        ]
+      }
+    },
+    {
+      "slug": "creatorflow",
+      "name": "CreatorFlow",
+      "kind": {
+        "pt": "Pessoal · Em desenvolvimento",
+        "en": "Personal · In progress"
+      },
+      "summary": {
+        "pt": "SaaS de gestão financeira para criadores digitais MEI: centraliza receitas de Hotmart, YouTube, Kiwify e mentorias em um único painel.",
+        "en": "Finance SaaS for Brazilian MEI content creators: brings Hotmart, YouTube, Kiwify and mentoring revenue into a single dashboard."
+      },
+      "details": {
+        "pt": "APIs REST com autenticação JWT, assinaturas via Stripe, controle do DAS e do limite anual do MEI, dashboards e relatórios em tempo real.",
+        "en": "REST APIs with JWT auth, Stripe subscriptions, MEI tax (DAS) and annual-limit tracking, real-time dashboards and reports."
+      },
+      "tags": [
+        "FastAPI",
+        "Next.js",
+        "React",
+        "PostgreSQL",
+        "Stripe",
+        "JWT"
+      ],
+      "repo": "https://github.com/victorgeroto/CreatorFlow",
+      "url": null,
+      "architecture": {
+        "flow": [
+          "Next.js",
+          "FastAPI",
+          "PostgreSQL"
+        ],
+        "integrations": [
+          "Stripe",
+          "JWT"
+        ]
+      }
+    },
+    {
+      "slug": "offline-first",
+      "name": "Expo + Java Offline First",
+      "kind": {
+        "pt": "Mobile · Didático",
+        "en": "Mobile · Teaching"
+      },
+      "summary": {
+        "pt": "App mobile que salva cadastros mesmo sem internet ou com o backend fora do ar, e sincroniza quando a conexão volta.",
+        "en": "Mobile app that saves records with no internet or with the backend down, and syncs once the connection is back."
+      },
+      "details": {
+        "pt": "SQLite local com fila de registros pendentes, detecção de rede com NetInfo e API em Spring Boot com JPA e H2.",
+        "en": "Local SQLite with a pending-records queue, network detection with NetInfo and a Spring Boot API with JPA and H2."
+      },
+      "tags": [
+        "React Native",
+        "Expo",
+        "SQLite",
+        "Spring Boot",
+        "H2"
+      ],
+      "repo": "https://github.com/victorgeroto/java-offline-first",
+      "url": null,
+      "architecture": {
+        "flow": [
+          "Expo + SQLite",
+          "Sync (NetInfo)",
+          "Spring Boot",
+          "H2"
+        ],
+        "integrations": []
+      }
+    },
+    {
+      "slug": "interfaces-industriais",
+      "name": "Interfaces Industriais 2.0",
+      "kind": {
+        "pt": "Acadêmico · Indústria 4.0",
+        "en": "Academic · Industry 4.0"
+      },
+      "summary": {
+        "pt": "Sistema supervisório web para ambientes industriais, com dispositivos, alarmes, históricos e controle de usuários.",
+        "en": "Web-based SCADA-style supervisory system for industrial environments, with devices, alarms, history and user management."
+      },
+      "details": {
+        "pt": "Integração com CLPs via OPC-UA e middleware, e telas IHM seguindo princípios da norma ISA-101.",
+        "en": "PLC integration through OPC-UA and middleware, with HMI screens following ISA-101 principles."
+      },
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "OPC-UA",
+        "Tailwind CSS"
+      ],
+      "repo": "https://github.com/victorgeroto/InterfacesIndustriais2.0",
+      "url": null,
+      "architecture": {
+        "flow": [
+          "CLP",
+          "OPC-UA",
+          "Middleware",
+          "Next.js (IHM)"
+        ],
+        "integrations": [
+          {
+            "pt": "Alarmes",
+            "en": "Alarms"
+          },
+          {
+            "pt": "Históricos",
+            "en": "History"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "greenagri",
+      "name": "GreenAgri",
+      "kind": {
+        "pt": "Acadêmico · Agro",
+        "en": "Academic · Agritech"
+      },
+      "summary": {
+        "pt": "Gestão agrícola: controle de colheitas, estoque, produtos e frota de veículos em uma única aplicação.",
+        "en": "Farm management: harvests, inventory, products and vehicle fleet in a single application."
+      },
+      "details": {
+        "pt": "API REST em camadas (controller, service, repository) com Spring Security e JPA, consumida por um front-end web.",
+        "en": "Layered REST API (controller, service, repository) with Spring Security and JPA, consumed by a web front-end."
+      },
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "JPA",
+        "JavaScript"
+      ],
+      "repo": "https://github.com/victorgeroto/GreenAgri",
+      "url": null,
+      "architecture": {
+        "flow": [
+          "JavaScript",
+          "Spring Boot",
+          "JPA"
+        ],
+        "integrations": [
+          "Spring Security"
+        ]
+      }
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "pt": "Português",
+        "en": "Portuguese"
+      },
+      "level": {
+        "pt": "Nativo",
+        "en": "Native"
+      }
+    },
+    {
+      "name": {
+        "pt": "Inglês",
+        "en": "English"
+      },
+      "level": {
+        "pt": "Técnico — leitura e escrita de documentação, código e comunicação profissional",
+        "en": "Technical — reading and writing docs, code and professional communication"
+      }
+    }
+  ]
+}
