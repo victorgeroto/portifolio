@@ -26,8 +26,8 @@ export function TopBar({ data, active, theme, onToggleTheme, onOpenPalette, onMe
   }, []);
 
   return (
-    <header className={`topbar fixed inset-x-0 z-30${isScrolled ? " is-scrolled" : ""}`}>
-      <div className="mx-auto flex h-full w-full max-w-[96rem] items-center justify-between gap-4 px-4 sm:px-8 lg:px-12">
+    <header className={`topbar fixed inset-x-0 z-30 ${isScrolled ? "is-scrolled" : ""}`}>
+      <div className="mx-auto flex h-full items-center justify-between gap-4 px-4 sm:px-8 lg:px-12">
         <a href="#top" className="topbar-brand shrink-0 text-xl font-bold tracking-tight">
           {data.profile.firstName}
           <span className="text-gradient"> {data.profile.lastName}</span>

@@ -228,6 +228,7 @@ body {
 }
 
 .topbar {
+  z-index: 30;
   color: var(--foreground);
   height: 4.25rem;
   top: 1rem;
