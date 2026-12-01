@@ -427,7 +427,7 @@ export function Experience({ data }: Props) {
           role="tablist"
           aria-orientation="vertical"
           onKeyDown={onKeyDown}
-          className="flex gap-2 overflow-x-auto pb-1 md:flex-col md:overflow-visible md:pb-0"
+          className="exp-tabs grid gap-2 sm:grid-cols-3 md:flex md:flex-col"
         >
           {data.experience.map((e, i) => {
             const isCurrent = e.positions.some((p) => p.end === null);
@@ -450,7 +450,7 @@ export function Experience({ data }: Props) {
                     : "border-line text-muted-foreground hover:border-border hover:text-foreground"
                 }`}
               >
-                <span className="block text-sm font-bold whitespace-nowrap md:whitespace-normal">{e.company}</span>
+                <span className="block text-sm font-bold">{e.company}</span>
                 <span className="mono-sm mt-0.5 flex items-center gap-1.5 text-muted-foreground">
                   {isCurrent && <span className="size-1.5 rounded-full bg-accent" aria-hidden="true" />}
                   {formatMonth(e.positions[0].start, lang)}
@@ -945,7 +945,7 @@ export function Contact({ data }: Props) {
                 <li key={r.k} className="flex items-center gap-2">
                   <span className="w-[5.5rem] shrink-0 text-accent">{r.k}</span>
                   <a
-                    className="link min-w-0 truncate"
+                    className="link min-w-0 truncate max-sm:whitespace-normal max-sm:break-all"
                     href={r.href}
                     target={r.download || r.href.startsWith("mailto") ? undefined : "_blank"}
                     rel="noopener"

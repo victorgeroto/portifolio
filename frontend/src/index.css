@@ -1062,3 +1062,12 @@ body {
 .research-product .research-steps li span { flex-shrink: 0; }
 .research-product .research-steps li i { flex-shrink: 0; padding-left: .5rem; font: .58rem var(--font-mono); white-space: nowrap; }
 @media (max-width: 640px) { .research-product .research-steps li { font-size: .6rem; } .research-product .research-steps li i { font-size: .5rem; } }
+
+/* Responsivo: números das abas nunca quebram e o celular da Tech Week cabe no palco. */
+.showcase-tab span { flex-shrink: 0; white-space: nowrap; }
+.techweek-mobile-stage { overflow: visible; padding-block: 1.25rem; }
+@media (max-width: 640px) {
+  .techweek-mobile-stage { min-height: 22rem; }
+  .techweek-mobile-stage .phone-focus { width: 9.5rem; height: 18rem; transform: rotateZ(1.5deg); }
+}
+@media (max-width: 380px) { .research-paper h4 { font-size: 1.45rem; } }
