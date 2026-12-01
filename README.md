@@ -12,8 +12,8 @@ Sorocaba, SP · Brasil
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.jpg">
-  <img alt="Página inicial do portfólio de Victor Toledo" src="docs/hero-light.jpg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark-v2.jpg">
+  <img alt="Página inicial do portfólio de Victor Toledo" src="docs/hero-light-v2.jpg">
 </picture>
 
 ## Sobre mim
